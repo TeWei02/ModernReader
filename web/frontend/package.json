@@ -16,10 +16,10 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@capacitor/android": "^7.6.9",
+    "@capacitor/android": "^9.0.0",
     "@capacitor/cli": "^7.6.9",
     "@capacitor/core": "^7.6.9",
-    "@capacitor/ios": "^7.6.9",
+    "@capacitor/ios": "^9.0.0",
     "jszip": "^3.10.2",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
@@ -32,7 +32,7 @@
     "@types/react": "^19.1.16",
     "@types/react-dom": "^19.1.9",
     "@vitejs/plugin-react": "^5.0.4",
-    "@vitest/ui": "^3.2.7",
+    "@vitest/ui": "^5.1.2",
     "autoprefixer": "^10.4.23",
     "eslint": "^9.36.0",
     "eslint-plugin-react-hooks": "^5.2.0",
@@ -40,10 +40,10 @@
     "globals": "^16.4.0",
     "husky": "^9.1.7",
     "jsdom": "^27.0.0",
-    "postcss": "^8.5.31",
+    "postcss": "^8.5.34",
     "tailwindcss": "^4.1.18",
     "vite": "npm:rolldown-vite@7.1.14",
-    "vitest": "^3.2.7"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "vite": "npm:rolldown-vite@7.1.14"
