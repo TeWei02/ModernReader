@@ -175,7 +175,7 @@ function App() {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <div className="brand"><span className="brand-mark">MR</span><div><strong>ModernReader</strong><small>讓閱讀變得可呼吸</small></div></div>
+        <div className="brand"><span className="brand-mark">MR</span><div><strong>ModernReader</strong><small>讓閱讀變得可呼吸</small><span className="brand-sign">摩登科技 Modern Tech</span></div></div>
         <div className="top-actions"><button className="ghost-button" disabled={isImporting} onClick={() => fileInput.current?.click()}>{isImporting ? '讀取中…' : '＋ 匯入書籍'}</button><input ref={fileInput} hidden type="file" accept=".epub,.txt,.md,.html,.htm" onChange={importFile} /><button className="icon-button" aria-label="切換字體大小" onClick={() => setFontSize(fontSize === 'large' ? 'normal' : 'large')}>Aa</button>{token ? <button className="account-button" onClick={() => { setToken(''); setAuthMessage('已登出'); }}>{accountEmail} · 登出</button> : <button className="account-button" onClick={() => setAuthOpen(true)}>登入同步</button>}</div>
       </header>
       {authOpen && <div className="auth-overlay" role="dialog" aria-modal="true"><div className="auth-card"><button className="auth-close" onClick={() => setAuthOpen(false)}>×</button><div className="eyebrow">MODERNREADER CLOUD</div><h2>{authMode === 'login' ? '登入你的閱讀空間' : '建立閱讀帳號'}</h2><input value={accountEmail} onChange={(event) => setAccountEmail(event.target.value)} placeholder="Email" type="email" /><input value={authPassword} onChange={(event) => setAuthPassword(event.target.value)} placeholder="密碼（至少 6 碼）" type="password" /><button className="primary-button auth-submit" onClick={authenticate}>{authMode === 'login' ? '登入' : '註冊'}</button>{authMessage && <p className="auth-message">{authMessage}</p>}<button className="auth-switch" onClick={() => { setAuthMode(authMode === 'login' ? 'register' : 'login'); setAuthMessage(''); }}>{authMode === 'login' ? '還沒有帳號？註冊' : '已有帳號？登入'}</button></div></div>}
@@ -199,6 +199,7 @@ function App() {
 
         <aside className="insight-panel"><div className="eyebrow">AI READING COMPANION</div><h2>一起理解這本書</h2><p className="muted">{token ? '已登入：摘要與問答會優先使用後端 AI。' : '離線模式會根據目前匯入的內容提供基礎回應。登入後可同步書櫃與標記。'}</p><div className="question-box"><textarea value={query} onChange={(e) => setQuery(e.target.value)} placeholder="問問這本書，例如：這一段的重點是什麼？" rows="4" /><button disabled={isAiLoading} onClick={askBook}>{isAiLoading ? '分析中…' : '詢問 ModernReader'} <span>↗</span></button></div>{answer && <div className="answer-box"><div className="answer-title">ModernReader 的回應</div>{answer}</div>}<div className="insight-divider" /><div className="eyebrow">YOUR READING SIGNALS</div><div className="signal"><span className="signal-dot calm" /><div><strong>{Object.keys(marks).length ? '你正在建立閱讀情緒地圖' : '還沒有情緒標記'}</strong><small>{Object.keys(marks).length ? `${Object.keys(marks).length} 個段落已被記錄` : '標記第一段，開始觀察自己的閱讀感受'}</small></div></div></aside>
       </main>
+      <footer className="site-footer"><span className="mark" aria-hidden="true" /><span className="site-footer-brand">摩登科技 <b>Modern Tech</b></span><small>ModernReader · AI 多感官智能閱讀器</small></footer>
     </div>
   );
 }

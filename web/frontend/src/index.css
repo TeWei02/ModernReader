@@ -1,24 +1,139 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
-
+/* ==========================================================================
+   Modern Tech 設計語言 v1.0 — 色彩 Token（規格書 §1）
+   主色 --a1 藍紫、輔色 --a2 青綠，永遠成對使用於漸層
+   ========================================================================== */
 :root {
-  font-family: 'Noto Sans TC', system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+  --bg: #0A0C10;    --bg2: #0E1117;
+  --fg: #F2F4F8;    --fg2: #C7CDD9;
+  --dim: #7C8598;   --dim2: #5A6273;
+  --line: rgba(255, 255, 255, .09);   --line2: rgba(255, 255, 255, .055);
+  --card: rgba(255, 255, 255, .042);  --card2: rgba(255, 255, 255, .07);
+  --a1: #6D8BFF;    --a2: #3FE0C8;
+  --shadow: 0 24px 60px -28px rgba(0, 0, 0, .85);
+  --r: 20px;
+
+  /* 字型（規格書 §4）：僅用系統字型堆疊，不引入外部字型 CDN */
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+}
+
+/* 淺色 Token：ThemeContext 會把 data-theme 寫在 <html> 上 */
+[data-theme="light"] {
+  --bg: #F7F8FB;    --bg2: #FFFFFF;
+  --fg: #101422;    --fg2: #2C3446;
+  --dim: #6B7280;   --dim2: #9AA1AE;
+  --line: rgba(16, 20, 34, .10);      --line2: rgba(16, 20, 34, .06);
+  --card: #FFFFFF;  --card2: #FFFFFF;
+  --a1: #3B5BDB;    --a2: #0FA98F;
+  --shadow: 0 20px 50px -30px rgba(16, 20, 34, .35);
+  color-scheme: light;
 }
 
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background-color: #fcfaf5;
-  color: #586e75;
+  background-color: var(--bg);
+  color: var(--fg);
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
-/* Solarized Color Variables */
+/* 雙色調光暈（規格書 §2）：固定鋪底，內容層需浮於其上 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(900px 520px at 12% -8%, rgba(109, 139, 255, .20), transparent 62%),
+    radial-gradient(760px 460px at 92% 4%, rgba(63, 224, 200, .14), transparent 60%),
+    radial-gradient(700px 500px at 50% 108%, rgba(139, 92, 246, .10), transparent 65%);
+}
+
+[data-theme="light"] body::before {
+  background:
+    radial-gradient(900px 520px at 12% -8%, rgba(59, 91, 219, .14), transparent 62%),
+    radial-gradient(760px 460px at 92% 4%, rgba(15, 169, 143, .10), transparent 60%);
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+/* 品牌 Mark 與品牌字組（規格書 §3） */
+.mark {
+  width: 26px;
+  height: 26px;
+  border-radius: 9px;
+  flex: 0 0 auto;
+  background: linear-gradient(135deg, var(--a1), var(--a2));
+  box-shadow: 0 6px 18px -6px rgba(109, 139, 255, .75);
+  display: grid;
+  place-items: center;
+}
+
+.mark::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: var(--bg);
+  opacity: .92;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-weight: 650;
+  letter-spacing: -.01em;
+  font-size: 15px;
+}
+
+.brand small {
+  color: var(--dim);
+  font-weight: 500;
+  font-size: 12.5px;
+  letter-spacing: .02em;
+}
+
+/* 頂欄（規格書 §5） */
+.mt-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: saturate(180%) blur(18px);
+  -webkit-backdrop-filter: saturate(180%) blur(18px);
+  background: color-mix(in srgb, var(--bg) 74%, transparent);
+  border-bottom: 1px solid var(--line2);
+}
+
+/* 導覽膠囊 Chip（規格書 §5） */
+.mt-navlink {
+  font-size: 13px;
+  color: var(--dim);
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--line2);
+  background: transparent;
+  transition: .22s;
+}
+
+.mt-navlink:hover {
+  color: var(--fg);
+  border-color: var(--line);
+  background: var(--card);
+}
+
+/* 遺留色票：改指向品牌 token，避免舊元件出現第二套色系 */
 :root {
   --solarized-base03: #002b36;
   --solarized-base02: #073642;
@@ -28,8 +143,8 @@ body {
   --solarized-base1: #93a1a1;
   --solarized-base2: #eee8d5;
   --solarized-base3: #fdf6e3;
-  --solarized-blue: #268bd2;
-  --solarized-green: #859900;
+  --solarized-blue: var(--a1);
+  --solarized-green: var(--a2);
   --solarized-orange: #cb4b16;
 }
 
