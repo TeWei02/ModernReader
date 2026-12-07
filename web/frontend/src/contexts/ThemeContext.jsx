@@ -3,16 +3,18 @@ import { createContext, useContext, useState, useEffect } from 'react';
 const ThemeContext = createContext();
 
 export const themes = {
+  // 色彩一律對應 Modern Tech 設計語言規格書 v1.0 的 token：
+  // primary → --a1、secondary → --a2、surface → --card、text → --fg、textSecondary → --fg2、border → --line
   dark: {
     name: 'dark',
     colors: {
-      primary: '#845ef7',
-      secondary: '#ff6b9d',
-      background: 'linear-gradient(135deg, #0f0a1f, #1a0f2e)',
-      surface: 'rgba(30, 15, 60, 0.95)',
-      text: '#ffffff',
-      textSecondary: 'rgba(255, 255, 255, 0.7)',
-      border: 'rgba(255, 255, 255, 0.1)',
+      primary: 'var(--a1)',          // #6D8BFF 藍紫主色
+      secondary: 'var(--a2)',        // #3FE0C8 青綠輔色
+      background: '#0A0C10',         // --bg
+      surface: 'var(--card)',        // rgba(255,255,255,.042)
+      text: 'var(--fg)',             // #F2F4F8
+      textSecondary: 'var(--fg2)',   // #C7CDD9
+      border: 'var(--line)',         // rgba(255,255,255,.09)
       error: '#ff6b9d',
       success: '#4ade80',
       warning: '#fbbf24'
@@ -21,13 +23,13 @@ export const themes = {
   light: {
     name: 'light',
     colors: {
-      primary: '#6d28d9',
-      secondary: '#ec4899',
-      background: 'linear-gradient(135deg, #f8fafc, #e2e8f0)',
-      surface: 'rgba(255, 255, 255, 0.95)',
-      text: '#1e293b',
-      textSecondary: 'rgba(30, 41, 59, 0.7)',
-      border: 'rgba(0, 0, 0, 0.1)',
+      primary: 'var(--a1)',          // #3B5BDB 淺色主色
+      secondary: 'var(--a2)',        // #0FA98F 淺色輔色
+      background: '#F7F8FB',         // --bg
+      surface: 'var(--card)',        // #FFFFFF
+      text: 'var(--fg)',             // #101422
+      textSecondary: 'var(--fg2)',   // #2C3446
+      border: 'var(--line)',         // rgba(16,20,34,.10)
       error: '#ef4444',
       success: '#22c55e',
       warning: '#f59e0b'

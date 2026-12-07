@@ -21,17 +21,29 @@ export default function Header() {
   };
 
   return (
-    <header className="accent-bg text-white p-4 sticky top-0 z-50 shadow-md">
-      <div className="container mx-auto flex justify-between items-center">
-        <h1 className="text-xl md:text-2xl font-bold">AI多感官智能閱讀器</h1>
-        
+    <header className="mt-topbar">
+      <div className="container mx-auto flex justify-between items-center gap-4 px-4 py-3">
+        {/* 品牌區：Modern Tech 品牌 mark + 署名 */}
+        <div className="brand" style={{ color: 'var(--fg)' }}>
+          <span className="mark" aria-hidden="true" />
+          <span>
+            摩登科技 <small>Modern Tech</small>
+            <span
+              className="block text-[11px] font-medium tracking-[.06em]"
+              style={{ color: 'var(--dim2)' }}
+            >
+              AI 多感官智能閱讀器
+            </span>
+          </span>
+        </div>
+
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex space-x-6 font-medium">
+        <nav className="hidden md:flex items-center gap-2">
           {sections.slice(1).map((section) => (
             <button
               key={section.id}
               onClick={() => handleScroll(section.id)}
-              className="hover:text-gray-200 bg-transparent border-none text-white cursor-pointer"
+              className="mt-navlink cursor-pointer"
             >
               {section.label}
             </button>
@@ -46,7 +58,8 @@ export default function Header() {
               setMobileNavValue(e.target.value);
               handleScroll(e.target.value.replace('#', ''));
             }}
-            className="bg-white text-gray-800 rounded p-2"
+            className="rounded-xl px-3 py-2 text-sm"
+            style={{ background: 'var(--card)', color: 'var(--fg)', border: '1px solid var(--line)' }}
           >
             {sections.map((section) => (
               <option key={section.id} value={`#${section.id}`}>
