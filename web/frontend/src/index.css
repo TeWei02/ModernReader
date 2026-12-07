@@ -21,7 +21,22 @@
   color-scheme: dark;
 }
 
-/* 淺色 Token：ThemeContext 會把 data-theme 寫在 <html> 上 */
+/* 淺色 Token：預設跟隨系統（prefers-color-scheme），
+   與 Davin-daily-briefs、Modern_agent 兩站行為一致 */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #F7F8FB;    --bg2: #FFFFFF;
+    --fg: #101422;    --fg2: #2C3446;
+    --dim: #6B7280;   --dim2: #9AA1AE;
+    --line: rgba(16, 20, 34, .10);      --line2: rgba(16, 20, 34, .06);
+    --card: #FFFFFF;  --card2: #FFFFFF;
+    --a1: #3B5BDB;    --a2: #0FA98F;
+    --shadow: 0 20px 50px -30px rgba(16, 20, 34, .35);
+    color-scheme: light;
+  }
+}
+
+/* 手動覆蓋：若日後把 data-theme 寫在 <html> 上，仍以此為準 */
 [data-theme="light"] {
   --bg: #F7F8FB;    --bg2: #FFFFFF;
   --fg: #101422;    --fg2: #2C3446;
@@ -55,6 +70,14 @@ body::before {
     radial-gradient(900px 520px at 12% -8%, rgba(109, 139, 255, .20), transparent 62%),
     radial-gradient(760px 460px at 92% 4%, rgba(63, 224, 200, .14), transparent 60%),
     radial-gradient(700px 500px at 50% 108%, rgba(139, 92, 246, .10), transparent 65%);
+}
+
+@media (prefers-color-scheme: light) {
+  body::before {
+    background:
+      radial-gradient(900px 520px at 12% -8%, rgba(59, 91, 219, .14), transparent 62%),
+      radial-gradient(760px 460px at 92% 4%, rgba(15, 169, 143, .10), transparent 60%);
+  }
 }
 
 [data-theme="light"] body::before {

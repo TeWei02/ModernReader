@@ -43,7 +43,7 @@ export const themes = {
 export function ThemeProvider({ children }) {
   const [themeName, setThemeName] = useState(() => {
     const saved = localStorage.getItem('theme');
-    return saved || 'dark';
+    return saved || 'auto';
   });
   
   const [resolvedTheme, setResolvedTheme] = useState(themes.dark);
