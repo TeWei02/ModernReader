@@ -1,6 +1,10 @@
-# 📖 ModernReader
+<div align="center">
 
-**Language:** [![English](https://img.shields.io/badge/English-English-f59e0b?style=flat-square&logo=readme&logoColor=white)](README.en.md) [![中文](https://img.shields.io/badge/中文-简体-0ea5e9?style=flat-square&logo=readme&logoColor=white)](README.md)
+<img src="assets/banner.svg" alt="ModernReader" width="100%"/>
+
+</div>
+
+**Language:** [![English](https://img.shields.io/badge/English-English-f59e0b?style=flat-square&logo=readme&logoColor=white)](README.en.md) [![中文](https://img.shields.io/badge/繁體中文-繁體中文版-0ea5e9?style=flat-square&logo=readme&logoColor=white)](README.md)
 
 > **Read with Rhythm. Feel the Words.**
 > Turn long-form reading into a multi-sensory, rhythm-driven experience — comprehension, pacing, and emotion, aligned.
