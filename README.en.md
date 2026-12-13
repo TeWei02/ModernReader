@@ -4,6 +4,24 @@
 
 </div>
 
+## Demo
+
+<div align="center">
+
+<img src="assets/demo.svg" alt="Demo" width="820"/>
+
+</div>
+
+```mermaid
+flowchart LR
+    A[Markdown / EPUB] --> B[Semantic deconstruction]
+    B --> C[Cognitive rhythm analysis]
+    C --> D[Text to speech]
+    C --> E[Sensory feedback]
+```
+
+
+
 **Language:** [![English](https://img.shields.io/badge/English-English-f59e0b?style=flat-square&logo=readme&logoColor=white)](README.en.md) [![中文](https://img.shields.io/badge/繁體中文-繁體中文版-0ea5e9?style=flat-square&logo=readme&logoColor=white)](README.md)
 
 > **Read with Rhythm. Feel the Words.**

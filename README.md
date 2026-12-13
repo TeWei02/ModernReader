@@ -4,6 +4,24 @@
 
 </div>
 
+## 示範 · Demo
+
+<div align="center">
+
+<img src="assets/demo.svg" alt="示範 · Demo" width="820"/>
+
+</div>
+
+```mermaid
+flowchart LR
+    A[Markdown / EPUB] --> B[語意解構]
+    B --> C[認知節奏分析]
+    C --> D[語音導讀]
+    C --> E[感官回饋]
+```
+
+
+
 **Language:** [![中文](https://img.shields.io/badge/繁體中文-繁體中文版-0ea5e9?style=flat-square&logo=readme&logoColor=white)](README.md) [![English](https://img.shields.io/badge/English-English-f59e0b?style=flat-square&logo=readme&logoColor=white)](README.en.md)
 
 > **Read with Rhythm. Feel the Words.**
