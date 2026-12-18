@@ -164,9 +164,9 @@ Star it ⭐, open an issue 💬, or send a PR 🚀 — see [`CONTRIBUTING.md`](h
 
 ## 硬體狀態 · Hardware status (2026-12-18)
 
-淘寶零件已於 2026-12-18 到貨（本人實拍見 [modernreader.tech/lab](https://modernreader.tech/lab)）：銅箔膠帶整卷 1 卷、鎳鈦絲（標籤 Φ0.8 mm、1 米，袋裝）、彩色矽膠線束、綠色轉接板 1 片、DIP 封裝元件管 1 管（型號字樣無法辨識，不猜）、圓形壓電片可見白色圓片（規格字樣無法辨識）。PZT 雙晶片與壓克力底板未出現在照片中，到貨狀態待確認，不猜。
+淘寶零件已於 2026-12-18 到貨（本人實拍見 [modernreader.tech/lab](https://modernreader.tech/lab)）：銅箔膠帶整卷 1 卷、鎳鈦絲（標籤 Φ0.8 mm、1 米，袋裝）、彩色矽膠線束、綠色轉接板 1 片、DIP 封裝元件管 1 管（型號字樣無法辨識，不猜）、圓形壓電片可見白色圓片（規格字樣無法辨識）。PZT 壓電片與壓克力底板在另外一張單、尚未到貨；DigiKey 四項（DRV2700×2、DRV2667×3、0.1Ω 電阻×5、TE 薄膜×2）確認沒有訂到，驅動 IC 未訂購。
 
-**狀態：零件到貨，台架尚未組裝、未通電、未量測；行程位移、刷新率、致動電壓、循環耐久、圖表理解提升五項指標仍未量測。** 不宣稱已組裝或已量測。
+**狀態：淘寶零件部分到貨，台架尚未組裝、未通電、未量測；行程位移、刷新率、致動電壓、循環耐久、圖表理解提升五項指標仍未量測。** 不宣稱已組裝或已量測。
 
 Parts arrived on 2026-12-18 (photo on the lab page). The bench is **not yet assembled, powered, or measured**; the five hardware metrics remain unmeasured.
 
