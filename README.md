@@ -162,6 +162,15 @@ Star it ⭐, open an issue 💬, or send a PR 🚀 — see [`CONTRIBUTING.md`](h
 
 ---
 
+## 硬體狀態 · Hardware status (2026-12-18)
+
+淘寶零件已於 2026-12-18 到貨（本人實拍見 [modernreader.tech/lab](https://modernreader.tech/lab)）：鎳鈦絲（標籤 Φ0.8 mm、1 米）、彩色矽膠線束、綠色轉接板 1 片、DIP 封裝元件管 1 管（型號字樣無法辨識，不猜）、圓形壓電片可見 2 片（規格字樣無法辨識）。
+
+**狀態：零件到貨，台架尚未組裝、未通電、未量測；行程位移、刷新率、致動電壓、循環耐久、圖表理解提升五項指標仍未量測。** 不宣稱已組裝或已量測。
+
+Parts arrived on 2026-12-18 (photo on the lab page). The bench is **not yet assembled, powered, or measured**; the five hardware metrics remain unmeasured.
+
+
 ## 📄 License
 
 MIT © Te-Wei Ko (柯德瑋)
