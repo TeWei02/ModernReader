@@ -164,10 +164,9 @@ Star it ⭐, open an issue 💬, or send a PR 🚀 — see [`CONTRIBUTING.md`](h
 
 ## 硬體狀態 · Hardware status (2026-12-18)
 
-淘寶訂單清單（主人提供）：PZT5 超薄壓電片圓片 10×0.1 全電極 ×8（浙江神镭，主人確認已到貨）、高透明壓克力板 3 mm 200×200 mm ×5（到貨狀態待確認）、3J 雙面導電銅箔膠帶 0.05×20 mm×20 m、進口 6N137 ×5（圓形白片主人說應該是光耦，待確認）、QFN20 轉 DIP20 轉接板 ×2、鎳鈦合金線（訂單 0.05 mm×1 m，照片標籤 Φ0.8 mm，以實物標籤為準，規格不一致待確認）、特軟矽膠線 30 AWG 多色。磁性表座與長尾夾預計 12/24 送達、尚未到；DigiKey 四項（DRV2700×2、DRV2667×3、0.1Ω 電阻×5、TE 薄膜×2）確認沒有訂到，驅動 IC 未訂購。狀態：淘寶零件部分到貨，台架尚未組裝、未通電、未量測；五項指標仍未量測。 不宣稱已組裝或已量測。
+零件部分到貨、台架組裝中，尚未組裝量測；五項指標仍未量測。實物照片等台機完成後再公開。
 
-Parts arrived on 2026-12-18 (photo on the lab page). The bench is **not yet assembled, powered, or measured**; the five hardware metrics remain unmeasured.
-
+Parts partially arrived; bench assembly in progress, not yet measured. Photos will be published after the bench is complete.
 
 ## 📄 License
 
