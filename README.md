@@ -37,6 +37,25 @@ flowchart LR
 
 ---
 
+## 論文與預印本 · Papers & Preprints
+
+五篇研究論文已於 Figshare 公開發布（預印本，**非同行評審**；模擬與實測在文中分開標明，AI 輔助已揭露）。作者 Te-Wei Ko，Modern Tech, Tainan, Taiwan。ORCID [0009-0003-1348-3558](https://orcid.org/0009-0003-1348-3558)。
+
+| 論文 | DOI |
+| :--- | :--- |
+| Universal Compilation: A Unified Framework for Cross-Species Signal Translation via a Programmable Matter Interface | [10.6084/m9.figshare.35387482](https://doi.org/10.6084/m9.figshare.35387482) |
+| A Programmable Matter Tactile Interface: Piezoelectric Array Shape Rendering for Non-Visual Reading | [10.6084/m9.figshare.35387794](https://doi.org/10.6084/m9.figshare.35387794) |
+| Tactile Chart Reading: An Information-Theoretic Model of Chart Comprehension on Refreshable Tactile Displays | [10.6084/m9.figshare.35387863](https://doi.org/10.6084/m9.figshare.35387863) |
+| Energy Extraction from a Discrete Time Crystal: A Floquet Model and Its Efficiency Limits | [10.6084/m9.figshare.35387914](https://doi.org/10.6084/m9.figshare.35387914) |
+| Can a Photon That Never Arrives Change a Molecule? A Null-Test Bench for Counterfactual Photochemistry | [10.6084/m9.figshare.35387968](https://doi.org/10.6084/m9.figshare.35387968) |
+
+### 純軟體實測（2026-12-18，真跑數字）
+
+- **萬物編譯**：Sharma et al. 2024 抹香鯨 coda 真實數據 8,719 筆，前六類 6,648 筆，kNN 分類準確率 **0.980**（balanced acc 0.927）、最近質心 0.808。分類準不證明語意翻譯，跨物種語意對齊仍缺配對真值。
+- **觸覺圖表**：Open-Meteo ERA5 台南 2025 全年逐時氣象 n=8,760，96×40 呈現日均溫 R² **0.960**；二階高度（binary pin）R² 全為負、不可用，多階高度是必要條件。論文模擬值偏樂觀，已據實對照。
+- **效能**：觸覺一幀 96×40 中位 **0.265 ms**（VM 實測），遠低於模擬致動刷新週期 11.5 ms，瓶頸在硬體不在軟體。手機/MCU 實機延遲未量。
+- 硬體五項指標（行程位移、刷新率、致動電壓、循環耐久、圖表理解提升）仍未量測，產品仍為 PoC。
+
 ## Why ModernReader?
 
 Reading long text is exhausting. Your eyes fatigue, your mind wanders, and plain TTS sounds like a robot reading a manual.
